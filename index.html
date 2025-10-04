@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Salma Bouchmela</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">Salma Bouchmela</div>
+    <nav class="navbar">
+      <a href="#about">À propos</a>
+      <a href="#skills">Compétences</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="fade-in">Assistante vertuelle  </h1>
+      <p class="slide-up">Création de sites modernes, SEO, assistance administrative.</p>
+      <a href="#contact" class="btn pulse">Me Contacter</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <!-- SECTION À PROPOS — Salma Bouchmela -->
+<section id="about" class="about-section" aria-labelledby="about-title">
+  <div class="about-container">
+
+    <!-- TITRE -->
+    <header class="about-header">
+      <h2 id="about-title">À propos</h2>
+      <p class="about-subtitle">Organisation • Web • SEO </p>
+    </header>
+
+    <!-- LIGNE PRINCIPALE : PHOTO + BIO -->
+    <div class="about-main" role="region" aria-label="Biographie et compétences principales">
+
+      <!-- PHOTO -->
+      <div class="about-photo">
+        <img src="image/salma.jpg" alt="Salma Bouchmela" />
+      </div>
+
+      <!-- BIO -->
+      <div class="about-bio" aria-labelledby="bio-title">
+        <h3 id="bio-title">Bio</h3>
+        <p class="lead">
+          Je m'appelle <strong>Salma Bouchmela</strong>. INTJ par nature et Lion par caractère, j'allie réflexion stratégique,
+          exigence et énergie. J'aide les entrepreneurs à transformer leurs idées en produits concrets : sites web performants,
+          contenus optimisés pour le SEO, et process administratifs clairs. Je privilégie la qualité, la méthode et la fiabilité —
+          pour que chaque projet reflète l'identité de son propriétaire tout en donnant des résultats mesurables.
+        </p>
+
+        <div class="about-cta">
+          <a class="btn" href="#contact" title="Me contacter">Contactez-moi</a>
+          <a class="btn ghost" href="assets/CV_Salma.pdf" title="Télécharger le CV" target="_blank" rel="noopener">Télécharger mon CV</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- HIGHLIGHTS : compétences + langues/méthode -->
+    <div class="about-highlights-wrapper">
+      <div class="about-highlights skills-section" aria-labelledby="highlights-title">
+        <h3 id="highlights-title">Compétences</h3>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-head">
+              <span class="skill-name">HTML &amp; CSS</span>
+              <span class="skill-level">90%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+              <div class="skill-fill" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-level">78%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78">
+              <div class="skill-fill" data-level="78"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <span class="skill-name">SEO & Rédaction</span>
+              <span class="skill-level">85%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+              <div class="skill-fill" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill">
+            <div class="skill-head">
+              <span class="skill-name">Administration / Organisation</span>
+              <span class="skill-level">92%</span>
+            </div>
+            <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92">
+              <div class="skill-fill" data-level="92"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-highlights info-section">
+        <!-- Langues -->
+        <div class="languages">
+          <h4>Langues</h4>
+          <ul>
+            <li>Français — courant</li>
+            <li>Anglais — avancé</li>
+          </ul>
+        </div>
+
+        <!-- Méthode / valeurs -->
+        <div class="values">
+          <h4>Ma méthode</h4>
+          <ul>
+            <li>Analyse & stratégie avant tout</li>
+            <li>Communication claire et délais respectés</li>
+            <li>Solutions simples, performantes et évolutives</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="portfolio section">
+    <h2>Portfolio</h2>
+    <div class="portfolio-container">
+      <div class="portfolio-item zoom-in">Projet 1</div>
+      <div class="portfolio-item zoom-in">Projet 2</div>
+      <div class="portfolio-item zoom-in">Projet 3</div>
+    </div>
+  </section>
+  
+  <!-- SECTION TARIFS -->
+<section id="pricing" class="pricing-section" aria-labelledby="pricing-title">
+  <div class="container">
+    <header class="pricing-header">
+      <h2 id="pricing-title">Tarifs</h2>
+      <p class="pricing-subtitle">Tarifs par heure pour mes services web et assistance virtuelle</p>
+    </header>
+
+    <div class="pricing-cards-wrapper">
+      <!-- Carte standard -->
+      <div class="pricing-card" data-animate>
+        <h3>Standard</h3>
+        <p class="price">25€/h</p>
+        <ul>
+          <li>Support web basique</li>
+          <li>Gestion administrative simple</li>
+          <li>Révisions illimitées pendant 1h</li>
+        </ul>
+        <span class="tag">Remise : -10% cette semaine !</span>
+        <a href="#contact" class="btn">Me contacter</a>
+      </div>
+
+      <!-- Carte premium -->
+      <div class="pricing-card" data-animate>
+        <h3>Premium</h3>
+        <p class="price">40€/h</p>
+        <ul>
+          <li>Développement web complet</li>
+          <li>SEO & optimisation</li>
+          <li>Support & suivi personnalisé</li>
+        </ul>
+        <span class="tag">Remise : -15% ce mois-ci !</span>
+        <a href="#contact" class="btn">Me contacter</a>
+      </div>
+
+      <!-- Carte VIP -->
+      <div class="pricing-card" data-animate>
+        <h3>VIP</h3>
+        <p class="price">60€/h</p>
+        <ul>
+          <li>Projet complet clé en main</li>
+          <li>Audit & optimisation avancée</li>
+          <li>Support prioritaire</li>
+        </ul>
+        <span class="tag">Remise : -20% pour 3 premières heures !</span>
+        <a href="#contact" class="btn">Me contacter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <header class="contact-header">
+      <h2>Contactez-moi</h2>
+      <p>Je suis disponible pour vos projets web, SEO et assistance virtuelle. N’hésitez pas à me contacter !</p>
+    </header>
+
+    <div class="contact-cards-wrapper">
+      <!-- Email -->
+      <div class="contact-card" data-animate>
+        <div class="icon">📧</div>
+        <h3>Email</h3>
+        <p><a href="mailto:salmabouchmela@gmail.com">salmabouchmela@gmail.com</a></p>
+      </div>
+
+      <!-- WhatsApp -->
+      <div class="contact-card" data-animate>
+        <div class="icon">📱</div>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/213752784894" target="_blank" rel="noopener">+213 752 78 48 94</a></p>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="contact-card" data-animate>
+        <div class="icon">🔗</div>
+        <h3>LinkedIn</h3>
+        <p><a href="https://linkedin.com/in/salma-bouchmela" target="_blank" rel="noopener">linkedin.com/in/salma-bouchmela</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Salma Bouchmela - Assistante Web et Virtuelle</p>
+  </footer>
+
+</body>
+</html>
